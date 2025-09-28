@@ -1,0 +1,19 @@
+{
+  "name": "foundry-perplexity",
+  "title": "Perplexity Kompendium",
+  "description": "Moduł z danymi kompendium Warhammer 4 edycja.",
+  "version": "1.0.0",
+  "minimumCoreVersion": "11",
+  "compatibleCoreVersion": "11",
+  "author": "Grzegorz",
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/style.css"],
+  "packs": [
+    {
+      "name": "kompendium-warhammer",
+      "label": "Kompendium Warhammer",
+      "path": "packs/kompendium.db",
+      "entity": "Item"
+    }
+  ]
+}

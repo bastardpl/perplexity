@@ -1,0 +1,1 @@
+console.log("Perplexity Kompendium załadowane.");
